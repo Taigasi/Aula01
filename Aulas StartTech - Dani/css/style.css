@@ -236,9 +236,7 @@ main {
     height: 100%;
     background-color: rgba(70, 50, 50, 70%);
     z-index: 10;
-    
-     
-    
+    visibility: hidden;
 }
 
 .modal{
@@ -250,6 +248,7 @@ main {
     text-align: center;
     width: 450px;
     height: 450px;
+    visibility: hidden;
 }
 
 .fechar{
@@ -260,6 +259,7 @@ main {
     cursor: pointer;
     border: 1px solid;
     color: #000000;
+    visibility: var();
 }
 
 form{
