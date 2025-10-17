@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <title>Página teste usando HTML e CSS</title>
+</head>
+<body>
+    <!-- main: determinar o tamanho do site e alinhar ele -->
+    <main>
+        <header id="cabecalho">
+
+                <nav id="menu">
+                    <a href="">Produtos</a>
+                    <a href="">Recursos</a>
+                    <a href="">Inspiração</a>
+                    <a href="">Preços</a>
+                </nav>
+
+                <div id="logo">
+                    <img src="assets/assets/images/figura1.png" alt="">
+                </div>
+
+                <nav id="menu_direito">
+                    <a href="#" class="link1"> <img src="/Aulas StartTech - Dani/assets/images/figura4.png" alt=""> </a>
+                    <a href="#" class="link2">Conectar</a>
+                    <a href="#" class="link3">Cadastre-se Gratuitamente</a>
+                </nav>
+
+        </header>
+
+            <section id="meio">
+            
+            <section id="lado_esquerdo">
+                <h1 id="titulo_meio" class="texto">
+                    As lojas do Mailchimp já estão disponiveis
+                </h1>
+                <p> Impulsione as vendas, envolva os clientes e anuncie seu negócio em um só lugar. Crie sua loja virtual gratuitamente.</p>
+               <a href="#" class="link4"> Saiba Mais</a>
+            </section>
+
+            <section id="lado_direito">
+               
+                <div id="big_mood"> 
+                    <div id="topo">
+                        <img src="/Aulas StartTech - Dani/assets/images/tres_pontinhos.png">
+                        <img src="/Aulas StartTech - Dani/assets/images/carrinho.png" class="direita">
+                    </div>
+
+                    <h3>Big Mood</h3>
+
+                    <div id="figura">
+                        <img src="/Aulas StartTech - Dani/assets/assets/images/figura2.png">
+                    </div>
+                
+
+                </div>
+                <div id="shopping_cart">
+                    <p>Shopping</p> 
+                    <div id="figura_cart">
+                        <img src="/Aulas StartTech - Dani/assets/assets/images/figua3.png">
+                    </div>
+                             <div id="checkout">Continue to Checkout</div>   
+                </div>
+
+            </section>
+        
+            </section>
+
+            <footer id="rodape">RODAPÉ</footer>
+
+            <!-- inicio do modal-->
+
+             <!-- tela escura transparente no fundo do modal-->
+              <div class="janela_escura">
+
+            <div class="modal">
+                <div class="fechar" onclick="fechar_modal()">X</div>
+                <br/>
+                <form>
+				<legend> <h2> Cadastre-se </h2> </legend>
+				<br />
+					<label>Digite seu nome: 
+					<input type="text" size="30" maxlength="30"  />
+					</label><br />
+					<label>Digite seu e-mail: 
+					<input type="mail" size="30" maxlength="30"  />
+					</label><br />
+					<label>Seu gênero: 
+					<select name="genero">
+						<option>masculino</option>
+						<option>feminino</option>
+						<option>outro</option>
+					</select>
+					</label><br />
+
+					<label>Digite sua senha:
+					<input type="password" size="8" />
+					</label>
+					<input type="submit" value="enviar" class="enviar" />
+				
+			</form>
+            </div>
+              </div>
+    </main>
+
+</body>
+</html>
